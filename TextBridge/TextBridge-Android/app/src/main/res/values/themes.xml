@@ -1,4 +1,0 @@
-<resources>
-    <style name="Theme.TextBridge" parent="android:Theme.Material.Light.NoActionBar" />
-    <color name="icon_background">#2563EB</color>
-</resources>
