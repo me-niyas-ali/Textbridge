@@ -1,6 +1,7 @@
 # TextBridge
 
-Type on Android, press Send, and the text is pasted into the focused field on Windows.
+Send text and files between Android phones (up to 5) and a Windows PC over Wi-Fi, encrypted.
+Update the PC and phone apps together: version 2 does not talk to version 1.
 
 - `TextBridge-Windows/` – desktop receiver (see its README)
 - `TextBridge-Android/` – Android app (Android 8.0+)
@@ -32,9 +33,11 @@ opened it from. With USB debugging: `adb install app-debug.apk`.
 If you switch from the debug to the release APK, uninstall the old one first.
 
 ## Acceptance test (run after building)
-1. PC window shows Running, IP and PIN.
-2. Phone connects; PC shows Phone Connected and the device name.
-3. Send into Notepad, Chrome's address bar and a Word document. Try English, Malayalam,
-   Arabic, Hindi, emoji, several lines and a very long message.
-4. Copy something on the PC, send from the phone, press Ctrl+V: your own copy comes back.
-5. Turn phone Wi-Fi off: the PC returns to Waiting for Phone within about 20 seconds.
+1. PC shows Running, a QR code, IP, PIN and security code.
+2. Scan the QR code. A card for the phone appears on the PC.
+3. Also connect once by typing the details; compare the security codes.
+4. Send text into Notepad and Chrome (English, Malayalam, Arabic, Hindi, emoji, several lines).
+5. Send a photo and a large video each way. Try Cancel, and Share from the Gallery.
+6. Put the app in the background and send a file from the PC.
+7. Connect a second phone and use both.
+8. Turn phone Wi-Fi off: its card disappears from the PC within about a minute.
